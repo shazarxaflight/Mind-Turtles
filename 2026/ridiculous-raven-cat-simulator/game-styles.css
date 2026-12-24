@@ -1,0 +1,88 @@
+/* basic styles to be used with all devices and under all conditions */
+
+address, article, aside, blockquote, body, cite, 
+div, dl, dt, dd, em, figcaption, figure, footer, 
+h1, h2, h3, h4, h5, h6, header, html, img, 
+li, main, nav, nav a, ol, p, section, span, ul {
+  margin: 0;
+  padding: 0;
+  border: 0;
+  font-size: 100%;
+  vertical-align: baseline;
+  background: transparent;
+  -webkit-box-sizing: border-box;
+  -moz-box-sizing: border-box;
+  box-sizing: border-box;  
+}
+
+/* set the default page element styles */
+
+html {
+  font-family: sans-serif;
+  line-height: normal;
+  text-align: center;
+  background-color: #1f1837;
+}
+
+body {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  width: 100%;
+  min-height: 100vh;
+  background: linear-gradient(rgba(0, 0, 0, 0), rgba(0, 0, 0, 0.7));
+}
+
+header {
+  margin-top: 40px;
+}
+
+header, footer {
+  width: 100%;
+}
+
+header h1 {
+  font-size: 3em;
+}
+
+ul, ol {
+  list-style: none;
+}
+
+h1 a {
+  text-decoration: none;
+}
+
+footer {
+  font-size: 0.75em;
+  margin-top: auto;
+  margin-bottom: 10px;
+  color: white;
+}
+
+section#content {
+  display: flex;
+  flex-flow: row wrap;
+  justify-content: center;
+  margin: 20px;
+  padding: 10px;
+}
+
+section#main, section.box, aside {
+  margin: 5px;
+  padding: 25px;
+  border: 3px solid green;
+  border-radius: 20px;
+  background-color: lavender;
+}
+
+h2 {
+  margin-bottom: 15px;
+  font-size: 1.5em;
+  line-height: 1.5em;
+  color: purple;
+}
+
+p {
+  margin-bottom: 10px;
+}
