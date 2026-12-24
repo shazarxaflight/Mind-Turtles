@@ -86,3 +86,13 @@ h2 {
 p {
   margin-bottom: 10px;
 }
+
+button#prevButton {
+  float: left;
+  margin-top: 50%;
+}
+
+button#nextButton {
+  float: right;
+  margin-top: 50%;
+}
