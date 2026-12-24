@@ -71,7 +71,8 @@ section#main {
 }
 
 section#main img {
-  max-height: 0.7vh;
+  max-height: 70vh;
+  max-width: 80%;
 }
 
 h2 {
