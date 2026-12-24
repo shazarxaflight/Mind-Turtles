@@ -68,7 +68,8 @@ section#content {
   padding: 10px;
 }
 
-section#main, section.box, aside {
+section#main {
+  flex: 3 1 340px;
   margin: 5px;
   padding: 25px;
   border: 3px solid green;
@@ -76,7 +77,12 @@ section#main, section.box, aside {
   background-color: lavender;
 }
 
+section#main img {
+  max-width: 90%;
+}
+
 h2 {
+  margin-top: 15px;
   margin-bottom: 15px;
   font-size: 1.5em;
   line-height: 1.5em;
