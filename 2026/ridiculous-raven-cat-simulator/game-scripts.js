@@ -30,8 +30,8 @@ nextButton.addEventListener("click", () => {
 });
 
 function updateCat() {
-  cat.src = "../images/image" + currentIndex + ".png";
-  catTitle.textContent = items[currentIndex - 1];
+  cat.src = "images/cat" + currentIndex + ".png";
+  catName.textContent = items[currentIndex - 1];
   prevButton.disabled = currentIndex - 1 === 0;
   nextButton.disabled = currentIndex === items.length;
 }
