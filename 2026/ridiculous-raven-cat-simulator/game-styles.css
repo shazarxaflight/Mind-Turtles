@@ -21,7 +21,7 @@ html {
   font-family: sans-serif;
   line-height: normal;
   text-align: center;
-  background-color: #1f1837;
+  background-color: #96d4fb;
 }
 
 body {
@@ -30,7 +30,7 @@ body {
   justify-content: center;
   width: 100%;
   min-height: 100vh;
-  background: linear-gradient(rgba(0, 0, 0, 0), rgba(0, 0, 0, 0.7));
+  background: linear-gradient(rgba(255, 255, 255, 0), rgba(255, 255, 255, 0.7));
 }
 
 header {
@@ -43,7 +43,7 @@ header, footer {
 
 header h1 {
   font-size: 3em;
-  color: #00FF00;
+  color: #0747e8;
 }
 
 footer {
@@ -67,7 +67,7 @@ section#main {
   padding: 25px;
   border: 3px solid green;
   border-radius: 20px;
-  background-color: lavender;
+  background-color: rgba(255, 255, 255, 0.7);
 }
 
 section#main img {
@@ -77,22 +77,22 @@ section#main img {
 
 h2 {
   margin-top: 15px;
-  margin-bottom: 15px;
+  margin-bottom: 5px;
   font-size: 1.5em;
   line-height: 1.5em;
-  color: purple;
+  color: green;
 }
 
 p {
-  margin-bottom: 10px;
+  margin-bottom: 5px;
 }
 
 button#prevButton {
   float: left;
-  margin-top: 50%;
+  margin-top: auto;
 }
 
 button#nextButton {
   float: right;
-  margin-top: 50%;
+  margin-top: auto;
 }
