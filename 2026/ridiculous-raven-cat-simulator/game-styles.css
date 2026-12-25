@@ -77,7 +77,7 @@ section#main img {
 }
 
 h2 {
-  margin-top: -5px;
+  margin-top: -10px;
   margin-bottom: 5px;
   font-size: 1.5em;
   line-height: 1.5em;
@@ -90,8 +90,10 @@ p {
 
 button#prevButton {
   float: left;
+  margin-right: 5px;
 }
 
 button#nextButton {
   float: right;
+  margin-left: 5px;
 }
