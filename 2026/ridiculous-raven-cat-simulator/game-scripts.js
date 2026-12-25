@@ -11,7 +11,7 @@ const items = ["Raven", "Raven With A Hat", "Raven With Glasses", "Raven With A 
 const descriptions = ["he is a cat", "he is a cat in a hat", "insert :cat_nerd: emoji here", "i like turtles", "i hope Raven likes turtles too", "flapflapflap", 
                       "what a good boy", "cat physics be like:", "what's happening", "WHAT'S HAPPENING", "this looks more sinister than it ought to", "uh oh", 
                       "you can't even see his teeth in this image", "teef", "a formidable predator", "tusks?", "he tries to bite faces, not necks", 
-                      "that title is totally not suspicious", "you can pet one kitty's head, and you can pet the other kitty's head!", "hey man, you got legs?" 
+                      "that title is totally not suspicious", "you can pet one kitty's head, and you can pet the other kitty's head!", "hey man, you got legs?", 
                       "long", "loooooooong", "loooooooong long loooooooooooooooooong cat", 
                       "floating on by", ":3", "oh hey you paid attention to the numbers. or you kept clicking just for fun. or both. anyway congrats"];
 let currentIndex = 1;
