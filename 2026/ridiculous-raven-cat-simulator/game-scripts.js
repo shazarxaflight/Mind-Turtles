@@ -1,0 +1,37 @@
+"use strict";
+
+/* scripts used by game.html */
+
+const items = ["Raven", "Raven With A Hat", "Raven With Glasses", "Raven With A Turtle Shell (Brown)", "Raven With A Turtle Shell (Green)", "Raven With Tiny Wings", 
+               "Raven (Lying Down)", "Raven (Upside Down)", "Raven (Blurry)", "Raven (Pixelated)", "Raven (Cheshire Cat)", "Raven (...oops he disappeared)", 
+               "Raven With Normal Teeth", "Raven With Big Teeth", "Raven With Smilodon Teeth", "Raven With Walrus Teeth", "Raven With Vampire Teeth", 
+               "Cat With A Normal Amount of Body Parts", "CAT WITH TWO HEADS", "CATerpillar!!", 
+               "Raven But He's Stretching", "Raven But He's REALLY Stretching", "Raven But He's REALLY REALLY Stretching", 
+               "Weirdly Floating Raven Head", "The End", "Raven That Says Moo"];
+let currentIndex = 1;
+
+const cat = document.getElementById("cat");
+const catName = document.getElementById("catName");
+const prevButton = document.getElementById("prevButton");
+const nextButton = document.getElementById("nextButton");
+
+prevButton.addEventListener("click", () => {
+  if (currentIndex - 1 > 0) {
+    currentIndex--;
+    updateCat();
+  }
+});
+
+nextButton.addEventListener("click", () => {
+  if (currentIndex < items.length) {
+    currentIndex++;
+    updateCat();
+  }
+});
+
+function updateCat() {
+  cat.src = "../images/image" + currentIndex + ".png";
+  catTitle.textContent = items[currentIndex - 1];
+  prevButton.disabled = currentIndex - 1 === 0;
+  nextButton.disabled = currentIndex === items.length;
+}
