@@ -73,10 +73,11 @@ section#main {
 section#main img {
   max-height: 70vh;
   max-width: 50%;
+  margin: 15px;
 }
 
 h2 {
-  margin-top: 15px;
+  margin-top: -5px;
   margin-bottom: 5px;
   font-size: 1.5em;
   line-height: 1.5em;
